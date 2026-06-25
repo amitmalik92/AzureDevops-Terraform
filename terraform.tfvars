@@ -1,0 +1,5 @@
+resource_group_name = "rg-demo-dev"
+location            = "Central India"
+vm_name             = "linux-demo-vm"
+admin_username      = "azureuser"
+public_key_path     = "~/.ssh/id_rsa.pub"
